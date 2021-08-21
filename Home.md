@@ -1,4 +1,9 @@
 Welcome to the SAG.bot wiki!
 
 [TODO]
-- 멤버 중 누군가 문제 풀이시, Channel에 메시지.
+- If one of member solves the problem, push message to Channel.
+  - member name
+  - problem's number
+  - language
+  - Solved time
+  - code? If possible
